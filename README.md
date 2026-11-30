@@ -49,3 +49,6 @@ chave.txt
 * Fernet
 * Colorama
 * Tkinter
+
+
+
