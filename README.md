@@ -50,5 +50,3 @@ chave.txt
 * Colorama
 * Tkinter
 
-
-
